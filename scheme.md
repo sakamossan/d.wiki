@@ -1,5 +1,3 @@
-# scheme
-
 ```sql
 CREATE TABLE "scrape_shop" (
   "created" datetime NOT NULL,
