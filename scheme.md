@@ -41,7 +41,7 @@ CREATE TABLE "db_attendance" (
 
 ## views
 
-```
+```sql
 CREATE VIEW girl_stat AS SELECT
   db_girl.*,
   SUM(wait) wait,
