@@ -1,3 +1,5 @@
+## tables
+
 ```sql
 CREATE TABLE "scrape_shop" (
   "created" datetime NOT NULL,
@@ -34,7 +36,12 @@ CREATE TABLE "db_attendance" (
   "clock_out" datetime NOT NULL,
   "girl_id" varchar(16) NOT NULL REFERENCES "db_girl" ("id")
 );
+```
 
+
+## views
+
+```
 CREATE VIEW girl_stat AS SELECT
   db_girl.*,
   SUM(wait) wait,
