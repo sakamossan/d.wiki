@@ -41,6 +41,8 @@ CREATE TABLE "db_attendance" (
 
 ## views
 
+[Example - girl_stat](http://ec2-52-193-30-21.ap-northeast-1.compute.amazonaws.com/queries/6/source)
+
 ```sql
 CREATE VIEW girl_stat AS SELECT
   db_girl.*,
@@ -62,4 +64,3 @@ JOIN
   scrape_shop ON scrape_shop.id = db_girl.shop_id
 GROUP BY t.girl_id;
 ```
-
